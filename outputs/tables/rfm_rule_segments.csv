@@ -1,0 +1,7 @@
+rfm_rule_segment,customers,revenue,avg_recency,avg_freq,revenue_share
+At Risk,359,1073103.2,343.2,7.6,0.062
+Champions,1463,12039612.2,20.5,15.6,0.69
+Lost / Hibernating,1511,633306.8,457.1,1.2,0.036
+Loyal,1219,2511015.3,78.4,5.4,0.144
+Needs Attention,854,775938.8,261.0,2.2,0.044
+New / Promising,447,414284.4,28.4,1.5,0.024

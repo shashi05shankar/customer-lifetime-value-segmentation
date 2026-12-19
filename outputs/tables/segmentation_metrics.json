@@ -1,0 +1,14 @@
+{
+ "k": 4,
+ "silhouette": 0.36659586773801256,
+ "ari_stability_mean": 0.9689028508792032,
+ "ari_stability_min": 0.9163176228483859,
+ "eta_sq": {
+  "log_recency": 0.719825387910105,
+  "log_frequency": 0.744893907793822,
+  "log_monetary": 0.7014536496968985,
+  "log_avg_order_value": 0.14518465479197565,
+  "log_total_units": 0.6331076253344099
+ },
+ "kruskal_monetary_p": 0.0
+}

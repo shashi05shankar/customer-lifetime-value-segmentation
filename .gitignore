@@ -1,0 +1,6 @@
+data/
+interview_preparation/
+__pycache__/
+*.pyc
+*.db
+.ipynb_checkpoints/

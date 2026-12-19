@@ -1,0 +1,5 @@
+segment,customers,mean_p_alive,mean_clv_12m,total_clv_12m,clv_share
+Champions,1184,0.97,5219.65,6180066.68,0.673
+New / Developing,1257,0.97,1076.75,1353480.24,0.147
+Lapsing Regulars,1452,0.8,778.82,1130852.59,0.123
+Lost / One-off,1960,0.92,265.77,520905.91,0.057

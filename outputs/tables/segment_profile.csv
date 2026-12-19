@@ -1,0 +1,5 @@
+cluster,customers,recency,frequency,monetary,revenue,segment,revenue_share,customer_share
+1,1184,17.0,13.0,5091.425,12813932.09,Champions,0.734,0.202
+0,1452,183.5,5.0,1507.63,2930184.44,Lapsing Regulars,0.168,0.248
+2,1257,24.0,3.0,732.07,1065532.04,New / Developing,0.061,0.215
+3,1960,402.5,1.0,282.775,637612.15,Lost / One-off,0.037,0.335
